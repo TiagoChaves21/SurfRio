@@ -1,0 +1,49 @@
+<ion-content [fullscreen]="true">
+  <div class="ocean">
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+  <div class="container">
+    <h1>Crie sua conta</h1>
+
+    <form [formGroup]="cadastroForm" (ngSubmit)="onSubmit()" class="cadastro-form">
+
+      <ion-item lines="none" class="input-item">
+        <ion-label position="floating">Nome completo</ion-label>
+        <ion-input formControlName="nome" placeholder="João da Silva"></ion-input>
+      </ion-item>
+
+      <ion-item lines="none" class="input-item">
+        <ion-label position="floating">Email</ion-label>
+        <ion-input type="email" formControlName="email" placeholder="joao@surf.com"></ion-input>
+      </ion-item>
+
+      <ion-item lines="none" class="input-item">
+        <ion-label position="floating">Senha</ion-label>
+        <ion-input 
+          [type]="showPassword ? 'text' : 'password'" 
+          formControlName="senha" 
+          placeholder="••••••••">
+        </ion-input>
+        <ion-button slot="end" fill="clear" (click)="togglePassword()">
+          <ion-icon [name]="showPassword ? 'eye-off' : 'eye'" color="light"></ion-icon>
+        </ion-button>
+      </ion-item>
+
+      <ion-button 
+        expand="block" 
+        type="submit" 
+        class="btn-cadastrar"
+        [disabled]="cadastroForm.invalid">
+        CRIAR CONTA
+      </ion-button>
+    </form>
+
+    <div class="links">
+      <ion-text color="light">
+        Já tem conta? <a routerLink="/login">Fazer login</a>
+      </ion-text>
+    </div>
+  </div>
+</ion-content>

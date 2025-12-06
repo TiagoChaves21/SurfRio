@@ -1,0 +1,69 @@
+
+<ion-content [fullscreen]="true">
+  <div class="ocean">
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+  <div class="container">
+    <h1>SurfRio</h1>
+    <!-- CARD PREVISÃO -->
+    <ion-card class="card-previsao">
+      <ion-card-header>
+        <ion-card-title><ion-icon name="cloudy"></ion-icon> Previsão do Dia</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <p><strong>Arpoador:</strong> 1.5m - 2m, período 12s, vento side-off</p>
+        <p><strong>Prainha:</strong> 2m - 2.5m, limpa, perfeita!</p>
+        <p><strong>Temperatura da água:</strong> 23°C</p>
+        <ion-badge color="success">CONDIÇÕES ÉPICAS</ion-badge>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- CARD MELHORES PICOS -->
+    <ion-card class="card-picos">
+      <ion-card-header>
+        <ion-card-title><ion-icon name="location"></ion-icon> Melhores Picos Agora</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-label>1º Prainha</ion-label>
+            <ion-badge color="warning">4.9</ion-badge>
+          </ion-item>
+          <ion-item>
+            <ion-label>2º Grumari</ion-label>
+            <ion-badge color="warning">4.7</ion-badge>
+          </ion-item>
+          <ion-item>
+            <ion-label>3º Arpoador</ion-label>
+            <ion-badge color="warning">4.5</ion-badge>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+
+    <!-- CARD RANKING -->
+    <ion-card class="card-ranking">
+      <ion-card-header>
+        <ion-card-title><ion-icon name="trophy"></ion-icon> Ranking da Semana</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-icon name="star" color="warning"></ion-icon>
+            <ion-label>1º Gabriel Medina</ion-label>
+            <ion-badge color="tertiary">12.450 pts</ion-badge>
+          </ion-item>
+          <ion-item>
+            <ion-label>2º Filipe Toledo</ion-label>
+            <ion-badge color="medium">11.890 pts</ion-badge>
+          </ion-item>
+          <ion-item>
+            <ion-label>3º Italo Ferreira</ion-label>
+            <ion-badge color="medium">11.200 pts</ion-badge>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+  </div>

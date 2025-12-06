@@ -1,0 +1,50 @@
+<ion-content [fullscreen]="true">
+  <div class="ocean">
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+
+  <div class="container">
+    <h1>Bem-vindo de volta!</h1>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form">
+      
+      <ion-item lines="none" class="input-item">
+        <ion-label position="floating">Email</ion-label>
+        <ion-input type="email" formControlName="email" placeholder="seu@email.com"></ion-input>
+      </ion-item>
+      <div class="error" *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+        Digite um email válido
+      </div>
+
+      <ion-item lines="none" class="input-item">
+        <ion-label position="floating">Senha</ion-label>
+        <ion-input 
+          [type]="showPassword ? 'text' : 'password'" 
+          formControlName="senha" 
+          placeholder="••••••••">
+        </ion-input>
+        <ion-button slot="end" fill="clear" (click)="togglePassword()">
+          <ion-icon [name]="showPassword ? 'eye-off' : 'eye'" color="light"></ion-icon>
+        </ion-button>
+      </ion-item>
+      <div class="error" *ngIf="loginForm.get('senha')?.invalid && loginForm.get('senha')?.touched">
+        Senha deve ter no mínimo 6 caracteres
+      </div>
+
+      <ion-button 
+        expand="block" 
+        type="submit" 
+        class="btn-login"
+        [disabled]="loginForm.invalid">
+        ENTRAR
+      </ion-button>
+    </form>
+
+    <div class="links">
+      <ion-text color="light">
+        <a routerLink="/cadastro">Criar conta</a>  
+      </ion-text>
+    </div>
+  </div>
+</ion-content>

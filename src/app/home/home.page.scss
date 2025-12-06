@@ -1,27 +1,34 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
+.temperature {
+  font-size: 4.5rem;
+  font-weight: bold;
   margin: 0;
+  text-align: center;
 }
 
-#container a {
-  text-decoration: none;
+.description {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #666;
+  margin: 8px 0 16px;
+}
+
+ion-card img {
+  margin: 0 auto;
+  display: block;
+  width: 100px;
+}
+
+.min-max {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.error-message {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  padding: 20px;
 }
